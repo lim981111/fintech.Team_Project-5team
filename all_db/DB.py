@@ -32,6 +32,13 @@ SCHEMA  = """
         answer     TEXT,
         created_at TEXT
     );
+    
+    CREATE TABLE IF NOT EXISTS edu_progress (
+        user_id        INTEGER,
+        contents_slno  INTEGER,
+        completed_at   TEXT,
+        PRIMARY KEY (user_id, contents_slno)
+    );
 """
 
 EDU_ORG = {
@@ -171,3 +178,23 @@ def list_mp4() :
         ).fetchall()
     return [dict(r) for r in rows]
 
+def done_mp4(user_id, contents_slno) :
+    # 하는일 : 교육자료 다 봤는디
+    # 사용처 : POST /edu/progress
+    conn = get_conn()
+    conn.execute("""
+    INSERT OR IGNORE INTO edu_progress VALUES (?,?, datetime('now'))
+    """, (user_id, contents_slno))
+    conn.commit()
+    conn.close()
+
+def done_user(user_id) :
+    # 하는일 : 다본 교육자료가 뭔지
+    # 사용처 : GET /edu/progress
+    with get_conn() as conn:
+        rows = conn.execute(
+            "SELECT contents_slno FROM edu_progress "
+            "WHERE user_id = ? ORDER BY contents_slno DESC",
+            (user_id,),
+        ).fetchall()
+    return [r['contents_slno'] for r in rows]

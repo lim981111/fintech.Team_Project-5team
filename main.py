@@ -40,7 +40,8 @@ wf.add_conditional_edges(
     router,
     {
         'normal':'normal',
-        'rag':'rag'
+        'rag':'rag',
+        'web':'web'
     }
 )
 
@@ -72,8 +73,8 @@ init_db()
 
 @app.get("/")
 def main():
-    #return FileResponse(os.path.join(DIST, "index.html"))
-    return RedirectResponse("http://localhost:8000/docs")
+    return FileResponse(os.path.join(DIST, "index.html"))
+    #return RedirectResponse("http://localhost:8000/docs")
 
 @app.get("/chats")
 def get_chats(user_id : int) : 
@@ -178,6 +179,20 @@ def edus_list() :
         })
 
     return transformation
+
+@app.get("/edu/progress")
+def finished_mp4(user_id : int) :
+    return done_user(user_id)
+
+
+class Fmp4Request(BaseModel):
+    user_id: int
+    contents_slno : int
+
+@app.post("/edu/progress")
+def finished_mp4_user(req: Fmp4Request) :
+    done_mp4(req.user_id, req.contents_slno)
+    return {"ok": True}
 
 
 """

@@ -49,3 +49,7 @@ beautifulsoup4
 
 torch
 PDFReader
+
+#opik
+opik
+llama-index-callbacks-opik

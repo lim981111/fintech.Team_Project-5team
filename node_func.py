@@ -27,7 +27,7 @@ load_dotenv()
 #llm = ChatOllama(model="gemma4:e4b", keep_alive="30m", num_ctx=8192)
 
 llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite")
-route_llm = ChatGoogleGenerativeAI(model="gemini-3.1-flash-lite", temperature=0)
+route_llm = ChatGoogleGenerativeAI(model="gemini-3.1-flash-lite", temperature=0, timeout=10, max_retries=1)
 
 
 def timed(name):
@@ -51,17 +51,22 @@ def router(state: State):
                  "주택", "아파트", "전세", "월세", "정책", "지원", "신용", "카드",
                  "투자", "주식", "세금", "소득", "자산", "복지", "수당")
 
-    if any(w in state["question"] for w in FINANCE_WORDS):
+    WEB_WORDS = ["인터넷", "웹 검색", "웹검색", "검색해", "최신"]
+
+    question = state.get("search_query") or state["question"]
+    if any(w in question for w in FINANCE_WORDS):
         return 'rag'
+    if any(w in question for w in WEB_WORDS):
+        return "web"
     
     sys_prompt = """
-        당신은 사용자의 [질문]을 분석하여 올바른 답변 경로(Route)를 판단하는 라우팅전문가 입니다.
+        당신은 사용자의 [질문]과 [이전 대화]를 분석하여 올바른 답변 경로(Route)를 판단하는 라우팅전문가 입니다.
         
         [분류 기준]
         - normal : 아래에 해당하는 경우에만 선택
             · 인사, 잡담, 감정 표현(위로가 필요한 말, 짜증, 푸념)
             · 금융과 무관한 일상 질문
-            · 이전 대화 내용을 되묻는 질문("방금 뭐라고 했지?", "아까 말한 거 다시 알려줘")도 포함
+            · 이전 대화 내용을 되묻는 질문("방금 뭐라고 했지?", "아까 말한 거 다시 알려줘" 등)도 포함
         - rag : 금융과 조금이라도 관련된 모든 질문
 
         [출력 규칙]
@@ -80,11 +85,11 @@ def router(state: State):
     #{{"route":"rag"}}
     try:
         result = chain.invoke({
-            'question': state['question'],
+            'question': question,
             "history": state.get("history", "")
             })
         route = result.get('route')
-    except Exception:
+    except Exception as e:
         print("라우터 오류:", e)
         route = 'rag'
 
@@ -166,8 +171,10 @@ def rag_answer_node(state: State):
     # [추가] 7인 이상 등 비율을 못 구한 경우 "None%"가 나가지 않게 처리
     ratio_text = f"기준 중위소득의 약 {round(ratio)}%" if ratio is not None else "알 수 없음"
 
+    today = datetime.now().strftime("%Y년 %m월 %d일")
+
     sys_prompt = """
-        당신은 주어진 [정책]과 [금융정보]를 바탕으로 질문에 답하는 금융 전문 상담전문가 입니다.
+        당신은 주어진 [정책]를 바탕으로 질문에 답하는 금융 전문 상담전문가 입니다.
         사용자의 [이름],[나이],[직업],[월 소득],[총 자산],[가족 구성원 수]를 고려하고,
         특히 사용자의 [중위소득비율]을 고려하여 답변해주세요.
         [중위소득비율]은 이미 계산된 값이니 직접 다시 계산하지 마세요.
@@ -175,9 +182,15 @@ def rag_answer_node(state: State):
         [정책]를 바탕으로 사용자가 이해하기 쉬운 단어와 문장으로 친절하게 답변해주세요.
         [정책]이 모두 "(관련 자료 없음)"이거나, 질문에 답하기에 자료가 부족하다면
         다른 말은 하지 말고 반드시 빈칸("")만 답하세요
+
+        만약 사용자가 인터넷 검색을 원하거나, [이전 대화]에서 정보가 마음에 들지 않아 다시 알려달라고 하거나 동일질문을 한다면
+        마찬가지로 다른 말은 하지 말고 반드시 빈칸("")만 답하세요
         
-        만약 [정책],[금융정보],[나이],[월 소득],[총 자산],[가족구성원수],[중위소득비율] 중
+        만약 [정책],[나이],[월 소득],[총 자산],[가족구성원수],[중위소득비율] 중
         비어있거나 알 수 없는 값이 있다면, 그 부분은 무시하고 답변하세요.
+
+        [정책]에 "예정"이라고 적혀 있어도, 그 시점이 [오늘 날짜]보다 과거이면 "예정"이라고 말하지 마세요
+        최우선적으로 [오늘 날짜]를 고려하여 [정책]이 현재 이미 시행 중인지, 향후 출시 예정인 [정책]인지 시점을 반드시 구분하여 정확히 안내하세요.
 
         [출력 규칙]
         - 반드시 한국어로 답변하세요
@@ -197,6 +210,9 @@ def rag_answer_node(state: State):
         - 가족 구성원 수 : {household_size}명
         - 금융 이해도 점수 : {score}점
         - 중위소득비율 : {ratio_text}
+
+        [오늘 날짜]
+        {today}
 
         [정책]
         {policy}
@@ -219,6 +235,7 @@ def rag_answer_node(state: State):
         "ratio_text": ratio_text,
         "policy": policy,
         #"data": data,
+        "today": today,
         "history": state.get("history", "")
     })
     print(f"  검색 {time.perf_counter() - t:.1f}초")
@@ -233,7 +250,13 @@ def rag_answer_node(state: State):
 def check_answer(state: State):
     answer = state['answer'].strip().strip('"\'')   # 공백과 따옴표를 벗겨서
     return "web" if answer == "" else "end"
-    
+
+WEB_WORDS = sorted(["인터넷에서", "인터넷", "웹 검색", "웹검색", "검색해줘", "검색해", "검색"], key=len, reverse=True)
+def clean_query(q):
+    for w in WEB_WORDS:      # 긴 단어부터 지워야 "인터넷에서"가 "에서"로 남지 않음
+        q = q.replace(w, "")
+    return q.strip()
+
 # tavily 응답
 @timed("web")
 def web_answer_node(state:State):
@@ -245,7 +268,7 @@ def web_answer_node(state:State):
     ratio = get_income_ratio(state['monthly_income'], state['household_size'])
     ratio_text = f"기준 중위소득의 약 {round(ratio)}%" if ratio is not None else "알 수 없음"
 
-    question = state.get("search_query") or state["question"]
+    question = clean_query(state.get("search_query") or state["question"]) or state["question"]
     search = TavilySearch(max_results=3,search_depth='basic', topic='general')
     result = search.invoke({'query':question})
     text = ''
@@ -277,6 +300,7 @@ def web_answer_node(state:State):
         - 뜬금없는 정책을 메인으로 끌고 와서 "근데 이건 안 됩니다"라고 맥을 끊는 답변을 하지 마세요. 처음부터 사용자의 조건(아파트 구입 여부 등)에 맞는 실질적인 대출 상품을 중심으로 안내하세요.
         - URL은 링크 형식 없이 주소 글자 그대로 한 줄에 쓰세요
         - 마크다운 문법(**, #, - 목록 기호 등)을 쓰지 말고 일반 문장으로 답하세요
+        - 사용자가 [이전 대화]의 답변을 더 쉽게 설명해 달라고 하면, [이전 대화]와 [웹 검색 결과]를 함께 참고해 쉬운 말로 풀어서 설명하세요
 
         
         [사용자 정보]
@@ -302,7 +326,7 @@ def web_answer_node(state:State):
     chain = prompt | llm | StrOutputParser()
 
     result = chain.invoke({
-        "question": state['question'],
+        "question": question,
         "age": state['age'],
         "job": state['job'],
         "monthly_income": f"{state['monthly_income']:,}",

@@ -1,0 +1,754 @@
+nohup: ignoring input
+INFO:     Will watch for changes in these directories: ['/home/elicer/fintech.Team_Project-5team']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [34004] using WatchFiles
+2026-11-24 09:27:31,622 - INFO - HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash "HTTP/1.1 200 OK"
+INFO:     Started server process [34007]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     106.240.88.226:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 09:29:04,202 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:29:12,701 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 504 Gateway Timeout"
+2026-11-24 09:29:13,217 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 09:29:13,666 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:29:14,523 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-24 09:29:16,044 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:29:17,927 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+라우터 오류: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+[router] 8.5초
+rag 검색 후 응답
+[RAG] score=0.646 | 정책명: 자산형성지원사업(희망저축계좌Ⅰ, Ⅱ) 
+ 상세
+[RAG] score=0.637 | 정책명: 청년내일저축계좌 
+ 상세내용 : 
+요약: 근로
+[RAG] score=0.636 | 정책명: 아동발달지원계좌(디딤씨앗통장)지원 
+ 상세내용
+[RAG] score=0.630 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+  검색 1.0초
+  검색 1.8초
+[rag] 1.8초
+tavily로 web검색 후 응답
+[web] 3.4초
+INFO:     106.240.88.226:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 09:29:58,655 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 09:29:58,697 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:29:59,501 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-24 09:30:00,978 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:30:02,491 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.647 | 정책명: 노후긴급자금 대부사업 
+ 상세내용 : 
+요약:
+[RAG] score=0.641 | 정책명: 저소득 지역가입자 보험료 지원 
+ 상세내용 :
+[RAG] score=0.636 | 정책명: 농업인 연금보험료 지원 
+ 상세내용 : 
+요약
+[RAG] score=0.630 | 정책명: 노후준비서비스 
+ 상세내용 : 
+요약: 국민의
+  검색 0.5초
+  검색 1.3초
+[rag] 1.3초
+tavily로 web검색 후 응답
+[web] 3.0초
+INFO:     106.240.88.226:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 09:32:57,169 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 09:32:57,209 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:32:58,639 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-24 09:33:00,057 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:33:01,373 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.647 | 정책명: 노후긴급자금 대부사업 
+ 상세내용 : 
+요약:
+[RAG] score=0.638 | 정책명: 저소득 지역가입자 보험료 지원 
+ 상세내용 :
+[RAG] score=0.634 | 정책명: 농업인 연금보험료 지원 
+ 상세내용 : 
+요약
+[RAG] score=0.632 | 정책명: 노후준비서비스 
+ 상세내용 : 
+요약: 국민의
+  검색 0.5초
+  검색 2.0초
+[rag] 2.0초
+tavily로 web검색 후 응답
+[web] 2.7초
+INFO:     106.240.88.226:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 09:33:48,519 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:33:58,075 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 504 Gateway Timeout"
+2026-11-24 09:33:58,574 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 09:33:58,618 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:33:59,673 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-24 09:34:01,379 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:34:02,435 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+라우터 오류: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+[router] 9.6초
+rag 검색 후 응답
+[RAG] score=0.675 | 정책명: 일상돌봄 서비스 사업 
+ 상세내용 : 
+요약:
+[RAG] score=0.675 | 정책명: 근로·자녀장려금 
+ 상세내용 : 
+요약: 소득
+[RAG] score=0.673 | 정책명: 의료급여(의료급여대지급금지원) 
+ 상세내용 :
+[RAG] score=0.672 | 정책명: 다문화·탈북학생 멘토링 
+ 상세내용 : 
+요약
+  검색 0.5초
+  검색 1.6초
+[rag] 1.6초
+tavily로 web검색 후 응답
+[web] 2.8초
+INFO:     106.240.88.226:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'node_func.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [34007]
+WARNING:  WatchFiles detected changes in 'node_func.py'. Reloading...
+2026-11-24 09:38:52,559 - INFO - HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash "HTTP/1.1 200 OK"
+INFO:     Started server process [36127]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [36127]
+WARNING:  WatchFiles detected changes in 'node_func.py'. Reloading...
+2026-11-24 09:38:59,026 - INFO - HTTP Request: GET https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash "HTTP/1.1 200 OK"
+INFO:     Started server process [36173]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     106.240.88.226:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 09:39:10,382 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 09:39:10,861 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:39:11,993 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-24 09:39:12,670 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:39:14,348 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.647 | 정책명: 노후긴급자금 대부사업 
+ 상세내용 : 
+요약:
+[RAG] score=0.641 | 정책명: 저소득 지역가입자 보험료 지원 
+ 상세내용 :
+[RAG] score=0.636 | 정책명: 농업인 연금보험료 지원 
+ 상세내용 : 
+요약
+[RAG] score=0.630 | 정책명: 노후준비서비스 
+ 상세내용 : 
+요약: 국민의
+  검색 1.0초
+  검색 2.2초
+[rag] 2.2초
+tavily로 web검색 후 응답
+[web] 2.3초
+INFO:     106.240.88.226:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 09:39:28,180 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 09:39:28,222 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:39:29,553 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-24 09:39:30,982 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 09:39:33,359 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.649 | 정책명: 노후긴급자금 대부사업 
+ 상세내용 : 
+요약:
+[RAG] score=0.638 | 정책명: 저소득 지역가입자 보험료 지원 
+ 상세내용 :
+[RAG] score=0.636 | 정책명: 농업인 연금보험료 지원 
+ 상세내용 : 
+요약
+[RAG] score=0.632 | 정책명: 노후준비서비스 
+ 상세내용 : 
+요약: 국민의
+  검색 0.5초
+  검색 1.9초
+[rag] 1.9초
+tavily로 web검색 후 응답
+[web] 3.8초
+INFO:     106.240.88.226:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+2026-11-24 13:13:56,659 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 13:13:57,502 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:14:06,897 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+2026-11-24 13:16:14,077 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 13:16:14,121 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:16:20,239 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+2026-11-24 13:16:24,821 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 13:16:24,865 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:16:26,037 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+2026-11-24 13:17:23,649 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 13:17:23,697 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:17:26,005 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+2026-11-24 13:24:43,971 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 13:24:44,012 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:24:53,713 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-24 13:24:53,714 - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 1.69 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-11-24 13:24:57,222 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/favicon.svg HTTP/1.1" 304 Not Modified
+2026-11-24 13:39:41,265 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 13:39:41,309 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:39:43,784 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/25 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 13:40:32,633 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 13:40:32,677 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:40:34,283 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.716 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.677 | 정책명: 농어가목돈마련저축 저축장려금 지급 
+ 상세내용
+[RAG] score=0.676 | 정책명: 자산형성지원사업(희망저축계좌Ⅰ, Ⅱ) 
+ 상세
+[RAG] score=0.673 | 정책명: 북한이탈주민 자산형성지원제도(미래행복통장) 
+
+  검색 0.5초
+  검색 2.1초
+[rag] 2.1초
+INFO:     116.33.101.76:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 13:46:10,592 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 13:46:10,636 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:46:12,805 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/71 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 13:47:06,463 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 13:47:06,501 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:47:08,864 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.716 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.677 | 정책명: 농어가목돈마련저축 저축장려금 지급 
+ 상세내용
+[RAG] score=0.676 | 정책명: 자산형성지원사업(희망저축계좌Ⅰ, Ⅱ) 
+ 상세
+[RAG] score=0.673 | 정책명: 북한이탈주민 자산형성지원제도(미래행복통장) 
+
+  검색 0.5초
+  검색 2.9초
+[rag] 2.9초
+INFO:     116.33.101.76:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 13:47:40,174 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 13:47:40,213 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:47:41,800 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-24 13:47:43,579 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 13:47:45,916 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-24 13:47:45,917 - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 1.58 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-11-24 13:47:49,418 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.699 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.666 | 정책명: 농어가목돈마련저축 저축장려금 지급 
+ 상세내용
+[RAG] score=0.665 | 정책명: 북한이탈주민 자산형성지원제도(미래행복통장) 
+
+[RAG] score=0.660 | 정책명: 청년내일저축계좌 
+ 상세내용 : 
+요약: 근로
+  검색 0.5초
+  검색 2.1초
+[rag] 2.1초
+tavily로 web검색 후 응답
+[web] 7.6초
+INFO:     116.33.101.76:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     27.0.238.117:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 14:09:50,646 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 14:09:50,687 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 14:09:52,658 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/70 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 14:10:46,911 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 14:10:46,951 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 14:10:49,241 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-24 14:10:49,242 - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 1.76 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-11-24 14:11:14,712 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-24 14:11:14,712 - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 2.06 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-11-24 14:11:18,980 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.718 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.690 | 정책명: 자산형성지원사업(희망저축계좌Ⅰ, Ⅱ) 
+ 상세
+[RAG] score=0.685 | 정책명: 농어가목돈마련저축 저축장려금 지급 
+ 상세내용
+[RAG] score=0.685 | 정책명: 청년내일저축계좌 
+ 상세내용 : 
+요약: 근로
+  검색 0.5초
+  검색 32.6초
+[rag] 32.6초
+INFO:     116.33.101.76:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+2026-11-24 14:12:29,110 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 14:12:29,158 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 14:12:31,888 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/71 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 14:13:28,188 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 14:13:28,226 - INFO - AFC is enabled with max remote calls: 10.
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.720 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.681 | 정책명: 자산형성지원사업(희망저축계좌Ⅰ, Ⅱ) 
+ 상세
+[RAG] score=0.678 | 정책명: 농어가목돈마련저축 저축장려금 지급 
+ 상세내용
+[RAG] score=0.677 | 정책명: 북한이탈주민 자산형성지원제도(미래행복통장) 
+
+  검색 0.5초
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/74 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "DELETE /chats/73?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/71 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "DELETE /chats/72?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "DELETE /chats/71?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/74 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/74 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "DELETE /chats/74?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 14:14:31,742 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+  검색 64.0초
+[rag] 64.0초
+INFO:     116.33.101.76:0 - "POST /chat HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/uvicorn/protocols/http/httptools_impl.py", line 422, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/applications.py", line 1194, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/routing.py", line 676, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/routing.py", line 282, in handle
+    await self.app(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 152, in app
+    response = await f(request)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 374, in run_endpoint_function
+    return await run_in_threadpool(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/telemetry/_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+  File "/home/elicer/fintech.Team_Project-5team/main.py", line 140, in chat_endpoint
+    add_message(chat_id, req.question, answer)
+  File "/home/elicer/fintech.Team_Project-5team/all_db/DB.py", line 137, in add_message
+    conn.execute(
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+2026-11-24 14:15:17,541 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-24 14:15:17,585 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-24 14:16:43,291 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-24 14:16:43,292 - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 1.94 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-11-24 14:17:51,552 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-24 14:17:51,552 - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 2.9 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-11-24 14:17:57,776 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-24 14:17:57,777 - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 4.12 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-11-24 14:18:13,139 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-24 14:18:13,140 - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 8.6 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-11-24 14:18:24,409 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-24 14:18:24,410 - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 16.1 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-11-24 14:18:51,091 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langchain_google_genai/chat_models.py", line 4204, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/google/genai/models.py", line 6310, in generate_content
+    response = self._generate_content_with_continuation(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/google/genai/models.py", line 6151, in _generate_content_with_continuation
+    response = self._generate_content(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/google/genai/models.py", line 4690, in _generate_content
+    response = self._api_client.request(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/google/genai/_api_client.py", line 2064, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/google/genai/_api_client.py", line 1838, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+  File "/usr/local/lib/python3.10/concurrent/futures/_base.py", line 451, in result
+    return self.__get_result()
+  File "/usr/local/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/tenacity/__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/google/genai/_api_client.py", line 1817, in _request_once
+    errors.APIError.raise_for_response(response)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/google/genai/errors.py", line 187, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/google/genai/errors.py", line 218, in raise_error
+    raise ServerError(status_code, response_json, response)
+google.genai.errors.ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/uvicorn/protocols/http/httptools_impl.py", line 422, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/uvicorn/middleware/proxy_headers.py", line 63, in __call__
+    return await self.app(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/applications.py", line 1194, in __call__
+    await super().__call__(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/applications.py", line 96, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/telemetry/_asgi.py", line 151, in __call__
+    await self.app(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/middleware/cors.py", line 91, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/middleware/cors.py", line 149, in simple_response
+    await self.app(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/routing.py", line 676, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 2811, in app
+    await route.handle(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 1330, in handle
+    await super().handle(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/routing.py", line 282, in handle
+    await self.app(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 166, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 152, in app
+    response = await f(request)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 745, in app
+    raw_response = await run_endpoint_function(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/routing.py", line 374, in run_endpoint_function
+    return await run_in_threadpool(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/starlette/concurrency.py", line 34, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/anyio/to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/anyio/_backends/_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/fastapi/telemetry/_api.py", line 244, in _run_sync_endpoint
+    return function(**arguments)
+  File "/home/elicer/fintech.Team_Project-5team/main.py", line 156, in side_chat_endpoint
+    result = side.invoke(side_state)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langgraph/pregel/main.py", line 4025, in invoke
+    for chunk in self.stream(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langgraph/pregel/main.py", line 3084, in stream
+    for _ in runner.tick(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langgraph/pregel/_runner.py", line 210, in tick
+    run_with_retry(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langgraph/pregel/_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langgraph/_internal/_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langgraph/_internal/_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "/home/elicer/fintech.Team_Project-5team/sidebar_ai.py", line 37, in last_answer
+    result = chain.invoke({
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langchain_core/runnables/base.py", line 3475, in invoke
+    input_ = context.run(step.invoke, input_, config)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langchain_google_genai/chat_models.py", line 3605, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 529, in invoke
+    self.generate_prompt(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 1920, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 1727, in generate
+    self._generate_with_cache(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langchain_core/language_models/chat_models.py", line 2065, in _generate_with_cache
+    result = self._generate(
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langchain_google_genai/chat_models.py", line 4210, in _generate
+    _handle_server_error(e)
+  File "/home/elicer/fintech.Team_Project-5team/.venv/lib/python3.10/site-packages/langchain_google_genai/chat_models.py", line 341, in _handle_server_error
+    raise GoogleAPIError(
+langchain_google_genai.chat_models.GoogleAPIError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 304 Not Modified
+INFO:     116.33.101.76:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 304 Not Modified
+INFO:     116.33.101.76:0 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+2026-11-25 01:01:14,496 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 01:01:14,547 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 01:01:16,085 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+2026-11-25 01:04:18,013 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 01:04:18,056 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 01:04:19,133 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/25 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-25 01:05:28,712 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 01:05:28,755 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 01:05:30,381 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.716 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.677 | 정책명: 농어가목돈마련저축 저축장려금 지급 
+ 상세내용
+[RAG] score=0.676 | 정책명: 자산형성지원사업(희망저축계좌Ⅰ, Ⅱ) 
+ 상세
+[RAG] score=0.673 | 정책명: 북한이탈주민 자산형성지원제도(미래행복통장) 
+
+  검색 0.5초
+  검색 2.2초
+[rag] 2.2초
+INFO:     116.33.101.76:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-25 01:06:05,158 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 01:06:05,200 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 01:06:06,302 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-25 01:06:07,923 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 01:06:09,639 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-11-25 01:06:09,640 - INFO - Retrying google.genai._api_client.BaseApiClient._request_once in 1.23 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-11-25 01:06:12,237 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.703 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.669 | 정책명: 농어가목돈마련저축 저축장려금 지급 
+ 상세내용
+[RAG] score=0.668 | 정책명: 북한이탈주민 자산형성지원제도(미래행복통장) 
+
+[RAG] score=0.663 | 정책명: 청년내일저축계좌 
+ 상세내용 : 
+요약: 근로
+  검색 0.5초
+  검색 1.6초
+[rag] 1.6초
+tavily로 web검색 후 응답
+[web] 5.9초
+INFO:     116.33.101.76:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 304 Not Modified
+INFO:     106.240.88.226:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 304 Not Modified
+INFO:     106.240.88.226:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     106.240.88.226:0 - "GET / HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
