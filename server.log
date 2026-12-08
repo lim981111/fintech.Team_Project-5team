@@ -752,3 +752,388 @@ INFO:     106.240.88.226:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 200 OK
 INFO:     106.240.88.226:0 - "GET /users/2 HTTP/1.1" 200 OK
 INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
 INFO:     106.240.88.226:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     211.231.103.92:0 - "GET / HTTP/1.1" 200 OK
+2026-11-25 06:42:45,702 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 06:42:45,744 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:42:47,633 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.719 | 정책명: 서민금융진흥원 금융상품 알선 
+ 상세내용 : 
+[RAG] score=0.697 | 정책명: 서민금융진흥원 신용･부채관리 컨설팅 
+ 상세내
+[RAG] score=0.691 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.679 | 정책명: 서민금융진흥원 금융교육 
+ 상세내용 : 
+요약
+  검색 0.5초
+  검색 2.4초
+[rag] 2.4초
+INFO:     127.0.0.1:50448 - "POST /chat HTTP/1.1" 200 OK
+2026-11-25 06:42:55,535 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 06:42:55,578 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:42:57,155 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.720 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.684 | 정책명: 농어가목돈마련저축 저축장려금 지급 
+ 상세내용
+[RAG] score=0.682 | 정책명: 청년내일저축계좌 
+ 상세내용 : 
+요약: 근로
+[RAG] score=0.675 | 정책명: 기초연금 
+ 상세내용 : 
+요약: 노인에게 기
+  검색 0.5초
+  검색 2.1초
+[rag] 2.1초
+INFO:     127.0.0.1:59810 - "POST /chat HTTP/1.1" 200 OK
+2026-11-25 06:43:04,265 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 06:43:04,310 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:43:06,015 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.744 | 정책명: 청년월세 지원사업 
+ 상세내용 : 
+요약: 고
+[RAG] score=0.741 | 정책명: 행복주택 공급 
+ 상세내용 : 
+요약: 청년,
+[RAG] score=0.734 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.733 | 정책명: 공공분양 
+ 상세내용 : 
+요약: 저소득층의 
+  검색 0.5초
+  검색 2.2초
+[rag] 2.2초
+INFO:     127.0.0.1:50804 - "POST /chat HTTP/1.1" 200 OK
+2026-11-25 06:43:13,764 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 06:43:13,809 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:43:15,164 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.780 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.749 | 정책명: 청년내일저축계좌 
+ 상세내용 : 
+요약: 근로
+[RAG] score=0.733 | 정책명: 청년내일채움공제 
+ 상세내용 : 
+요약: 청년
+[RAG] score=0.702 | 정책명: 청년월세 지원사업 
+ 상세내용 : 
+요약: 고
+  검색 0.5초
+  검색 1.9초
+[rag] 1.9초
+INFO:     127.0.0.1:47222 - "POST /chat HTTP/1.1" 200 OK
+2026-11-25 06:43:22,851 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 06:43:22,893 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:43:24,777 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.775 | 정책명: 근로·자녀장려금 
+ 상세내용 : 
+요약: 소득
+[RAG] score=0.758 | 정책명: 저소득 지역가입자 보험료 지원 
+ 상세내용 :
+[RAG] score=0.758 | 정책명: 국가유공자등생활조정수당 
+ 상세내용 : 
+요약
+[RAG] score=0.757 | 정책명: 생계급여(맞춤형 급여) 
+ 상세내용 : 
+요약
+  검색 0.6초
+  검색 2.5초
+[rag] 2.5초
+INFO:     127.0.0.1:47232 - "POST /chat HTTP/1.1" 200 OK
+2026-11-25 06:43:31,761 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:43:32,695 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-25 06:43:33,210 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 06:43:33,252 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:43:34,262 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-25 06:43:35,903 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:43:37,477 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.9초
+rag 검색 후 응답
+[RAG] score=0.758 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.755 | 정책명: 청년내일저축계좌 
+ 상세내용 : 
+요약: 근로
+[RAG] score=0.734 | 정책명: 청년내일채움공제 
+ 상세내용 : 
+요약: 청년
+[RAG] score=0.718 | 정책명: 아동발달지원계좌(디딤씨앗통장)지원 
+ 상세내용
+  검색 0.5초
+  검색 1.6초
+[rag] 1.6초
+tavily로 web검색 후 응답
+[web] 3.2초
+INFO:     127.0.0.1:33908 - "POST /chat HTTP/1.1" 200 OK
+2026-11-25 06:43:49,836 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:43:50,736 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-25 06:43:50,743 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:43:51,588 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.9초
+일반 응답
+INFO:     127.0.0.1:46968 - "POST /chat HTTP/1.1" 200 OK
+2026-11-25 06:43:59,394 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:44:00,329 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-25 06:44:00,336 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:44:01,512 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.9초
+일반 응답
+INFO:     127.0.0.1:50336 - "POST /chat HTTP/1.1" 200 OK
+2026-11-25 06:44:05,968 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:44:06,937 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-25 06:44:06,945 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:44:08,162 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 1.0초
+일반 응답
+INFO:     127.0.0.1:50178 - "POST /chat HTTP/1.1" 200 OK
+2026-11-25 06:44:17,123 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-25 06:44:17,165 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:44:17,772 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-25 06:44:19,108 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-25 06:44:20,184 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.735 | 정책명: 서민금융진흥원 금융상품 알선 
+ 상세내용 : 
+[RAG] score=0.688 | 정책명: 서민금융진흥원 신용･부채관리 컨설팅 
+ 상세내
+[RAG] score=0.682 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.677 | 정책명: 서민금융진흥원 금융교육 
+ 상세내용 : 
+요약
+  검색 0.6초
+  검색 1.2초
+[rag] 1.2초
+tavily로 web검색 후 응답
+[web] 2.4초
+INFO:     127.0.0.1:48358 - "POST /chat HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET / HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats/81 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats/82 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats/84 HTTP/1.1" 200 OK
+INFO:     104.47.39.126:0 - "HEAD / HTTP/1.1" 405 Method Not Allowed
+INFO:     221.138.244.2:0 - "GET / HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+2026-11-26 02:08:19,928 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-26 02:08:20,847 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-26 02:08:20,854 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-26 02:08:23,439 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.9초
+일반 응답
+INFO:     221.138.244.2:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-26 02:08:39,302 - INFO - AFC is enabled with max remote calls: 10.
+router로 분류
+INFO:     221.138.244.2:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-26 02:08:49,172 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 504 Gateway Timeout"
+2026-11-26 02:08:49,665 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-26 02:08:49,709 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-26 02:08:53,803 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-26 02:08:53,824 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-26 02:08:55,556 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-26 02:08:56,612 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-26 02:09:00,986 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+라우터 오류: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
+[router] 9.9초
+rag 검색 후 응답
+[RAG] score=0.600 | 정책명: 모성보호육아지원(출산전후휴가(유산ㆍ사산휴가 포
+[RAG] score=0.598 | 정책명: 디지털배움터 
+ 상세내용 : 
+요약: AI·디
+[RAG] score=0.594 | 정책명: 산림복지서비스이용권 
+ 상세내용 : 
+요약: 
+[RAG] score=0.594 | 정책명: 대지급금 
+ 상세내용 : 
+요약: 근로자가 기
+  검색 0.5초
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.623 | 정책명: 자산형성지원사업(희망저축계좌Ⅰ, Ⅱ) 
+ 상세
+[RAG] score=0.619 | 정책명: 청년내일저축계좌 
+ 상세내용 : 
+요약: 근로
+[RAG] score=0.617 | 정책명: 재난적의료비 지원 사업 
+ 상세내용 : 
+요약
+[RAG] score=0.615 | 정책명: 서민금융진흥원 소액보험(한부모가정의료보험) 
+
+  검색 0.4초
+  검색 6.4초
+[rag] 6.4초
+tavily로 web검색 후 응답
+  검색 7.6초
+[rag] 7.6초
+INFO:     221.138.244.2:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-26 02:09:02,679 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+[web] 7.1초
+INFO:     221.138.244.2:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 304 Not Modified
+INFO:     116.33.101.76:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 304 Not Modified
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats/85 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats/86 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats/86 HTTP/1.1" 200 OK
+2026-11-26 02:11:11,522 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-26 02:11:11,559 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-26 02:11:17,834 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.710 | 정책명: 청년내일저축계좌 
+ 상세내용 : 
+요약: 근로
+[RAG] score=0.690 | 정책명: 아동발달지원계좌(디딤씨앗통장)지원 
+ 상세내용
+[RAG] score=0.680 | 정책명: 자산형성지원사업(희망저축계좌Ⅰ, Ⅱ) 
+ 상세
+[RAG] score=0.673 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+  검색 0.5초
+  검색 6.8초
+[rag] 6.8초
+INFO:     221.138.244.2:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-26 02:12:44,988 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-26 02:12:46,118 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-11-26 02:12:46,624 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-26 02:12:46,669 - INFO - AFC is enabled with max remote calls: 10.
+router로 분류
+[router] 1.1초
+rag 검색 후 응답
+[RAG] score=0.679 | 정책명: 생계급여(맞춤형 급여) 
+ 상세내용 : 
+요약
+[RAG] score=0.675 | 정책명: 자산형성지원사업(희망저축계좌Ⅰ, Ⅱ) 
+ 상세
+[RAG] score=0.674 | 정책명: 청년월세 지원사업 
+ 상세내용 : 
+요약: 고
+[RAG] score=0.674 | 정책명: 불법사금융예방대출 
+ 상세내용 : 
+요약: 불
+  검색 0.5초
+INFO:     221.138.244.2:0 - "GET /chats/78 HTTP/1.1" 200 OK
+2026-11-26 02:12:51,788 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+  검색 5.7초
+[rag] 5.7초
+INFO:     221.138.244.2:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats/86 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET / HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/index-BWifiDOD.js HTTP/1.1" 304 Not Modified
+INFO:     116.33.101.76:0 - "GET /assets/index-Dt5cRChw.css HTTP/1.1" 304 Not Modified
+INFO:     116.33.101.76:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /assets/favicon.svg HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-26 02:14:30,396 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-26 02:14:30,437 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-26 02:14:35,722 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.716 | 정책명: 청년미래적금 
+ 상세내용 : 
+요약: 청년의 
+[RAG] score=0.677 | 정책명: 농어가목돈마련저축 저축장려금 지급 
+ 상세내용
+[RAG] score=0.676 | 정책명: 자산형성지원사업(희망저축계좌Ⅰ, Ⅱ) 
+ 상세
+[RAG] score=0.673 | 정책명: 북한이탈주민 자산형성지원제도(미래행복통장) 
+
+  검색 0.6초
+  검색 5.9초
+[rag] 5.9초
+INFO:     116.33.101.76:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET / HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /users/2 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats/86 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/85 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats/78 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/contents HTTP/1.1" 200 OK
+INFO:     116.33.101.76:0 - "GET /edu/progress?user_id=2 HTTP/1.1" 200 OK
+2026-11-26 02:15:55,481 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-26 02:15:55,524 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-26 02:16:03,364 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+RAG 정보 검색
+주어진 데이터를 가지고 최종 응답 완성
+INFO:     116.33.101.76:0 - "POST /side_chat HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+2026-11-26 02:16:49,720 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-embedding-001:batchEmbedContents "HTTP/1.1 200 OK"
+2026-11-26 02:16:49,761 - INFO - AFC is enabled with max remote calls: 10.
+2026-11-26 02:16:55,875 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+router로 분류
+[router] 0.0초
+rag 검색 후 응답
+[RAG] score=0.716 | 정책명: 내집마련 디딤돌 대출 
+ 상세내용 : 
+요약:
+[RAG] score=0.679 | 정책명: 공공분양 
+ 상세내용 : 
+요약: 저소득층의 
+[RAG] score=0.672 | 정책명: 통합공공임대 
+ 상세내용 : 
+요약: 최저소득
+[RAG] score=0.672 | 정책명: 행복주택 공급 
+ 상세내용 : 
+요약: 청년,
+  검색 0.5초
+  검색 6.7초
+[rag] 6.7초
+INFO:     221.138.244.2:0 - "POST /chat HTTP/1.1" 200 OK
+INFO:     221.138.244.2:0 - "GET /chats?user_id=2 HTTP/1.1" 200 OK
+INFO:     27.0.238.186:0 - "GET / HTTP/1.1" 200 OK
